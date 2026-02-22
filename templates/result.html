@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container fade-in">
+        <!-- Result Header -->
+        <div class="header">
+            <h1>📊 Prediction Result</h1>
+        </div>
+
+        <!-- Result Display -->
+        <div class="result-card {{ status }}">
+            <h2 class="result-text">{{ prediction_text }}</h2>
+            <p class="confidence">Confidence: {{ confidence }}%</p>
+        </div>
+
+        <!-- Input Summary -->
+        <div class="summary">
+            <h3>📋 Input Summary</h3>
+            <div class="summary-item">
+                <span>📚 Study Hours</span>
+                <span class="value">{{ study }} hrs</span>
+            </div>
+            <div class="summary-item">
+                <span>📋 Attendance</span>
+                <span class="value">{{ attendance }}%</span>
+            </div>
+            <div class="summary-item">
+                <span>📝 Previous Marks</span>
+                <span class="value">{{ marks }}</span>
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <a href="/" class="btn-back">🔙 Predict Again</a>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Powered by Machine Learning | AIML Project</p>
+        </div>
+    </div>
+</body>
+</html>
